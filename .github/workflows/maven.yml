@@ -14,10 +14,10 @@ jobs:
 
     services:
       postgresdb:
-        image: postgres:latest
+        image: postgres:19.0-trixie
         env:
           POSTGRES_USER: postgres
-          POSTGRES_PASSWORD: ${{ secrets.POSTGRES_PASSWORD }}
+          POSTGRES_PASSWORD: postgres
           POSTGRES_DB: postgres
         ports:
           - 5432:5432
